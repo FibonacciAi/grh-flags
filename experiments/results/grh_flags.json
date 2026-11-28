@@ -1,0 +1,263 @@
+{
+ "catalog": [
+  {
+   "result": "Deterministic Miller-Rabin (bases up to 2 log^2 n)",
+   "where": "is_prime_grh here; textbook",
+   "source": "Bach 1990",
+   "needs": "GRH for Dirichlet L-functions",
+   "status": "SETTLED",
+   "note": "Lean proof of RH and Dirichlet GRH (Alpoge, 20 Nov 2026; kernel-checked, review ongoing)"
+  },
+  {
+   "result": "Least quadratic non-residue mod p is at most 2 log^2 p",
+   "where": "deterministic square roots mod p",
+   "source": "Ankeny 1952; Bach 1990",
+   "needs": "GRH for Dirichlet L-functions",
+   "status": "SETTLED",
+   "note": "Lean proof of RH and Dirichlet GRH (Alpoge, 20 Nov 2026; kernel-checked, review ongoing)"
+  },
+  {
+   "result": "psi(x; q, a) = x/phi(q) + O(sqrt(x) log^2 x)",
+   "where": "prime counts in progressions",
+   "source": "standard explicit formula",
+   "needs": "GRH for Dirichlet L-functions",
+   "status": "SETTLED",
+   "note": "Lean proof of RH and Dirichlet GRH (Alpoge, 20 Nov 2026; kernel-checked, review ongoing)"
+  },
+  {
+   "result": "Effective bounds for L(1, chi) and class numbers of quadratic fields",
+   "where": "Littlewood-type bounds",
+   "source": "Littlewood 1928",
+   "needs": "GRH for Dirichlet L-functions",
+   "status": "SETTLED",
+   "note": "Lean proof of RH and Dirichlet GRH (Alpoge, 20 Nov 2026; kernel-checked, review ongoing)"
+  },
+  {
+   "result": "pi(x) within sqrt(x) log x / (8 pi)",
+   "where": "pi_interval here",
+   "source": "Schoenfeld 1976",
+   "needs": "RH for zeta(s)",
+   "status": "SETTLED",
+   "note": "Lean proof of RH and Dirichlet GRH (Alpoge, 20 Nov 2026; kernel-checked, review ongoing)"
+  },
+  {
+   "result": "Class group and units of K (Bach bound)",
+   "where": "PARI bnfinit, Magma ClassGroup, LMFDB",
+   "source": "Bach 1990; Belabas-Diaz y Diaz-Friedman 2008",
+   "needs": "RH for the Dedekind zeta of the field",
+   "status": "PER FIELD",
+   "note": "PARI's bnfcertify removes the assumption at extra cost"
+  },
+  {
+   "result": "Effective Chebotarev for a Galois extension L/Q",
+   "where": "least prime in a Frobenius class",
+   "source": "Lagarias-Odlyzko 1977; Bach-Sorenson 1996",
+   "needs": "RH for the Dedekind zeta of the field",
+   "status": "PER FIELD",
+   "note": "depends on the field: pass f"
+  },
+  {
+   "result": "Artin's primitive root conjecture",
+   "where": "density of primes with a as primitive root",
+   "source": "Hooley 1967",
+   "needs": "GRH for Dedekind zeta of Kummer fields",
+   "status": "OPEN",
+   "note": "needs GRH for Kummer fields Q(zeta_n, a^(1/n)), which are non-abelian for n > 2"
+  }
+ ],
+ "fields": [
+  {
+   "polynomial": "x**2-229",
+   "name": "Q(sqrt 229)",
+   "galois": "C2",
+   "covered": true,
+   "reason": "K is abelian, so zeta_K is a product of Dirichlet L-functions: covered by Dirichlet GRH",
+   "factors": {
+    "zeta": [
+     14.134725142,
+     21.022039639,
+     25.01085758
+    ],
+    "L(s, chi mod 229, real)": [
+     1.4315485580813478,
+     2.5577580641947026,
+     3.5912119524854424,
+     5.693400191934472,
+     6.830187081529129,
+     7.695169240638422,
+     9.132438714426842,
+     9.596075871490182,
+     10.217930245644942,
+     11.943674560809919,
+     12.923262933760453,
+     14.169199092620461,
+     14.88742431338323,
+     16.24396807367555,
+     16.865674725463318,
+     18.09020435558922,
+     18.900388335640848,
+     19.827572018154804,
+     20.377606606578603,
+     21.591320339663227,
+     22.288549690254328,
+     24.176185080088644,
+     24.903100019295547,
+     25.597693603165148,
+     26.189491385118007,
+     27.102212349680205,
+     28.08227060084974,
+     29.285362710016738,
+     29.685975806426967
+    ]
+   }
+  },
+  {
+   "polynomial": "x**2+23",
+   "name": "Q(sqrt -23)",
+   "galois": "C2",
+   "covered": true,
+   "reason": "K is abelian, so zeta_K is a product of Dirichlet L-functions: covered by Dirichlet GRH",
+   "factors": {
+    "zeta": [
+     14.134725142,
+     21.022039639,
+     25.01085758
+    ],
+    "L(s, chi mod 23, real)": [
+     2.871339848930367,
+     4.21518980422972,
+     6.7311891507195405,
+     8.3348490301244,
+     10.633871230218588,
+     12.581696786969626,
+     13.604131724738556,
+     15.385560733598584,
+     15.938101367347977,
+     18.985931202695873,
+     19.987766847888764,
+     21.203602256396255,
+     22.874076023463118,
+     23.94644729526782,
+     25.4625610104825,
+     26.486391237836845,
+     28.502865498702423
+    ]
+   }
+  },
+  {
+   "polynomial": "x**3-x**2-2*x+1",
+   "name": "Q(zeta_7)+, cyclic cubic",
+   "galois": "order 3, abelian",
+   "covered": true,
+   "reason": "K is abelian, so zeta_K is a product of Dirichlet L-functions: covered by Dirichlet GRH",
+   "factors": {
+    "zeta": [
+     14.134725142,
+     21.022039639,
+     25.01085758
+    ],
+    "L(s, chi mod 7, complex)": [
+     4.356401624736284,
+     8.785554714499074,
+     10.73611998749339,
+     12.532547822686272,
+     15.937448204687959,
+     17.616053198876543,
+     20.03055898508203,
+     21.314647244104254,
+     23.203672461346656,
+     26.169944908019833,
+     27.87337549022489,
+     28.599793774440894
+    ],
+    "L(s, chi mod 7, complex)'": [
+     6.2012300427558795,
+     7.927430898092039,
+     11.010444862072488,
+     13.829867899861366,
+     16.013727134150407,
+     18.04485754217402,
+     19.11388571948958,
+     22.75640595577431,
+     23.955938435167973,
+     25.72310440610836,
+     27.455596088974882,
+     29.33850518072369
+    ]
+   }
+  },
+  {
+   "polynomial": "x**4+x**3+x**2+x+1",
+   "name": "Q(zeta_5)",
+   "galois": "order 4, abelian",
+   "covered": true,
+   "reason": "K is abelian, so zeta_K is a product of Dirichlet L-functions: covered by Dirichlet GRH",
+   "factors": {
+    "zeta": [
+     14.134725142,
+     21.022039639,
+     25.01085758
+    ],
+    "L(s, chi mod 5, complex)": [
+     6.1835781954508535,
+     8.457229174423228,
+     12.674946417011357,
+     14.82502557032843,
+     17.33780210685304,
+     18.998588041686144,
+     22.48758458302875,
+     24.365279775402296,
+     25.53118680043343,
+     27.982756935693594
+    ],
+    "L(s, chi mod 5, real)": [
+     6.648453344727715,
+     9.83144443288667,
+     11.958845626083516,
+     16.033821128384233,
+     17.566994292325557,
+     19.540732622784752,
+     22.227405454458246,
+     24.588466217408193,
+     26.77609594800414,
+     28.461035100177522,
+     29.707909350480964
+    ],
+    "L(s, chi mod 5, complex)'": [
+     4.132903705212851,
+     9.44293112972851,
+     11.282896441581599,
+     14.115464266569646,
+     16.99590394259029,
+     19.72905478631163,
+     21.283047157777872,
+     22.96557643479148,
+     26.47278891481337,
+     27.81247022179307,
+     29.702781034797287
+    ]
+   }
+  },
+  {
+   "polynomial": "x**3-2",
+   "name": "Q(2^(1/3))",
+   "galois": "order 6, non-abelian",
+   "covered": false,
+   "reason": "the Galois closure of K is non-abelian, so zeta_K contains an Artin L-function of dimension >= 2; not covered"
+  },
+  {
+   "polynomial": "x**4-2",
+   "name": "Q(2^(1/4))",
+   "galois": "order 8, non-abelian",
+   "covered": false,
+   "reason": "the Galois closure of K is non-abelian, so zeta_K contains an Artin L-function of dimension >= 2; not covered"
+  },
+  {
+   "polynomial": "x**5-x+1",
+   "name": "x^5 - x + 1",
+   "galois": "order 120, non-abelian",
+   "covered": false,
+   "reason": "the Galois closure of K is non-abelian, so zeta_K contains an Artin L-function of dimension >= 2; not covered"
+  }
+ ]
+}

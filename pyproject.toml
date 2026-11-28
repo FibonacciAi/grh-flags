@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grh-flags"
+version = "0.1.0"
+description = "Which 'assuming GRH' results does the 2026 Lean proof of RH + Dirichlet GRH settle? A field-by-field checker."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.20", "mpmath>=1.2", "sympy>=1.12"]
+
+[project.optional-dependencies]
+chart = ["matplotlib>=3.4"]
+
+[tool.setuptools.packages.find]
+include = ["prime_sonar*"]
